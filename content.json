@@ -1,0 +1,112 @@
+{
+  "_EDIT_ME": "This is the only file you need to edit. Everything here is placeholder text: replace it with real details. Keep the quotes and commas. Lines starting with _ are notes and never appear on the site.",
+
+  "site": {
+    "name": "Kajal Tiwari",
+    "nameHindi": "काजल तिवारी",
+    "_EDIT_ME": "Tagline and intro are suggestions",
+    "tagline": "Classical & Devotional Vocalist",
+    "intro": [
+      "सुर ही साधना, सुर ही प्रार्थना।",
+      "Raag ki gehraai aur bhajan ki bhakti, ek hi awaaz mein."
+    ],
+    "logo": "media/logo/logo.svg",
+    "ambientAudio": "media/audio/ambient.m4a",
+    "footerLine": "Made with love for music"
+  },
+
+  "about": {
+    "_EDIT_ME_timeline": "Replace years and milestones",
+    "timeline": [
+      { "year": "Year 1", "title": "Pehla sur", "text": "[Sample] Where it began: the first lessons at home and the first song learned by heart." },
+      { "year": "Year 2", "title": "Formal training begins", "text": "[Sample] Started learning Hindustani classical vocal under Guru ji." },
+      { "year": "Year 3", "title": "First stage", "text": "[Sample] The first performance in front of an audience: which event, which city, which bhajan." },
+      { "year": "Year 4", "title": "Music examinations", "text": "[Sample] Name of the examination, the institution and the level completed." },
+      { "year": "Year 5", "title": "Deeper into raag", "text": "[Sample] Longer riyaaz, vilambit khayal and the raags that became favourites." },
+      { "year": "Today", "title": "Sharing the music", "text": "[Sample] Performing, recording and sharing raags and bhajans with listeners." }
+    ],
+    "_EDIT_ME_learnings": "icon is any free solid icon name from fontawesome.com, without the fa- prefix",
+    "learnings": [
+      { "icon": "music", "title": "Styles", "text": "[Sample] Khayal, bhajan, and semi-classical forms." },
+      { "icon": "sun", "title": "Raags", "text": "[Sample] Yaman, Bhairav, Bhimpalasi, and others in practice." },
+      { "icon": "guitar", "title": "Instruments", "text": "[Sample] Tanpura and harmonium for riyaaz and accompaniment." },
+      { "icon": "building-columns", "title": "Institutions", "text": "[Sample] Name of the music school or university." }
+    ],
+    "_EDIT_ME_achievements": "Add only real awards and exams",
+    "achievements": [
+      { "title": "[Sample] Award or competition name", "text": "Position, organiser and year" },
+      { "title": "[Sample] Music examination", "text": "Level, institution and year" },
+      { "title": "[Sample] Notable performance", "text": "Event, city and year" },
+      { "title": "[Sample] Scholarship or recognition", "text": "Who gave it, and why it matters" }
+    ],
+    "guru": {
+      "_EDIT_ME": "Please get Guru ji's permission for the photo, write-up and quote",
+      "name": "[Guru ji's name]",
+      "photo": "media/photos/guru.svg",
+      "text": [
+        "[Sample] Every note begins with the Guru. Write here how you first met, and what that first lesson felt like.",
+        "[Sample] Then share what Guru ji taught you: patience in riyaaz, purity of sur, and respect for the parampara."
+      ],
+      "quote": "[Sample] Add a line Guru ji often says."
+    }
+  },
+
+  "_EDIT_ME_tracks": "The audio files are computer-made demo tones, not recordings. type must be Raag or Bhajan. cover, prahar, raag and date are optional. Set download to true to show a Download button.",
+  "tracks": [
+    { "title": "Raag Yaman", "type": "Raag", "raag": "Yaman", "prahar": "Evening", "note": "[Sample] Demo tone. Add your recording.", "audio": "media/audio/sample-yaman.m4a", "cover": "", "date": "2026-01-01", "download": false },
+    { "title": "Raag Bhairav", "type": "Raag", "raag": "Bhairav", "prahar": "Early morning", "note": "[Sample] Demo tone. Add your recording.", "audio": "media/audio/sample-bhairav.m4a", "cover": "", "date": "2026-01-01", "download": false },
+    { "title": "Raag Bhimpalasi", "type": "Raag", "raag": "Bhimpalasi", "prahar": "Afternoon", "note": "[Sample] Demo tone. Add your recording.", "audio": "media/audio/sample-bhimpalasi.m4a", "cover": "", "date": "2026-01-01", "download": false },
+    { "title": "पायोजी मैंने राम रतन धन पायो", "type": "Bhajan", "raag": "", "prahar": "", "note": "[Sample] Demo tone. Lyrics: Meerabai (traditional).", "audio": "media/audio/sample-bhajan-1.m4a", "cover": "", "date": "2026-01-01", "download": false },
+    { "title": "वैष्णव जन तो", "type": "Bhajan", "raag": "", "prahar": "", "note": "[Sample] Demo tone. Lyrics: Narsinh Mehta (traditional).", "audio": "media/audio/sample-bhajan-2.m4a", "cover": "", "date": "2026-01-01", "download": false },
+    { "title": "ठुमक चलत रामचंद्र", "type": "Bhajan", "raag": "", "prahar": "", "note": "[Sample] Demo tone. Lyrics: Tulsidas (traditional).", "audio": "media/audio/sample-bhajan-3.m4a", "cover": "", "date": "2026-01-01", "download": false }
+  ],
+
+  "_EDIT_ME_social": "Paste full profile links. type can be instagram, youtube, facebook, spotify, whatsapp, x, linkedin, soundcloud or email. Delete any line you do not use.",
+  "social": [
+    { "type": "instagram", "url": "https://www.instagram.com/" },
+    { "type": "youtube", "url": "https://www.youtube.com/" },
+    { "type": "facebook", "url": "https://www.facebook.com/" },
+    { "type": "spotify", "url": "https://open.spotify.com/" },
+    { "type": "soundcloud", "url": "https://soundcloud.com/" },
+    { "type": "email", "url": "mailto:hello@example.com" }
+  ],
+  "_EDIT_ME_video": "Optional: paste a YouTube video link to show it on the page",
+  "latestVideo": "",
+
+  "albums": [
+    { "id": "journey", "title": "Musical Journey" },
+    { "id": "collection", "title": "Photo Collection" },
+    { "id": "stage", "title": "Stage Performances" }
+  ],
+  "_EDIT_ME_photos": "album must match one of the ids above",
+  "photos": [
+    { "album": "journey", "path": "media/photos/journey-1.svg", "caption": "[Sample] First lessons" },
+    { "album": "journey", "path": "media/photos/journey-2.svg", "caption": "[Sample] Morning riyaaz" },
+    { "album": "journey", "path": "media/photos/journey-3.svg", "caption": "[Sample] With the tanpura" },
+    { "album": "journey", "path": "media/photos/journey-4.svg", "caption": "[Sample] Music class" },
+    { "album": "journey", "path": "media/photos/journey-5.svg", "caption": "[Sample] Examination day" },
+    { "album": "journey", "path": "media/photos/journey-6.svg", "caption": "[Sample] Guru Purnima" },
+    { "album": "collection", "path": "media/photos/collection-1.svg", "caption": "[Sample] Portrait" },
+    { "album": "collection", "path": "media/photos/collection-2.svg", "caption": "[Sample] Festival evening" },
+    { "album": "collection", "path": "media/photos/collection-3.svg", "caption": "[Sample] Backstage" },
+    { "album": "collection", "path": "media/photos/collection-4.svg", "caption": "[Sample] With fellow musicians" },
+    { "album": "collection", "path": "media/photos/collection-5.svg", "caption": "[Sample] Recording day" },
+    { "album": "collection", "path": "media/photos/collection-6.svg", "caption": "[Sample] A quiet moment" },
+    { "album": "stage", "path": "media/photos/stage-1.svg", "caption": "[Sample] Opening aalap" },
+    { "album": "stage", "path": "media/photos/stage-2.svg", "caption": "[Sample] Bhajan sandhya" },
+    { "album": "stage", "path": "media/photos/stage-3.svg", "caption": "[Sample] Annual concert" },
+    { "album": "stage", "path": "media/photos/stage-4.svg", "caption": "[Sample] With tabla and harmonium" },
+    { "album": "stage", "path": "media/photos/stage-5.svg", "caption": "[Sample] Temple performance" },
+    { "album": "stage", "path": "media/photos/stage-6.svg", "caption": "[Sample] Final namaskar" }
+  ],
+
+  "contact": {
+    "_EDIT_ME": "whatsapp: country code + number, digits only, like 919876543210. Leave it empty to hide the button. formspree: paste your form link from formspree.io, like https://formspree.io/f/abcdwxyz. While it is empty, the form opens the visitor's email app instead.",
+    "message": "Performance, collaboration, ya bas sangeet ki baat karni ho, I would love to hear from you.",
+    "email": "hello@example.com",
+    "whatsapp": "",
+    "whatsappText": "Namaste! I found you through your website.",
+    "city": "[Your city], India",
+    "formspree": ""
+  }
+}
